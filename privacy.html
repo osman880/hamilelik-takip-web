@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gizlilik Politikası — Gebem: Hamilelik & Gebelik</title>
+    <title>Gizlilik Politikası — Gebem: Hamilelik &amp; Gebelik</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -146,6 +146,7 @@
         .back-link a:hover {
             background: #1B5E20;
         }
+        .card a { color: #2E7D32; overflow-wrap: anywhere; }
         .footer {
             text-align: center;
             margin-top: 48px;
@@ -158,172 +159,142 @@
     <div class="container">
         <div class="header">
             <h1>Gizlilik Politikası</h1>
-            <p>Son güncelleme: 2 Nisan 2026</p>
+            <p>Son güncelleme: 15 Aralık 2026</p>
         </div>
 
         <div class="card">
             <h2>1. Genel Bakış</h2>
-            <p>Gebem: Hamilelik &amp; Gebelik ("Uygulama"), anne adaylarının hamilelik sürecini takip etmesi amacıyla geliştirilmiş bir mobil uygulamadır. Gizliliğinize saygı duyuyor ve kişisel verilerinizin korunmasını ciddiye alıyoruz.</p>
+            <p>Gebem: Hamilelik &amp; Gebelik ("Uygulama"), anne adaylarının hamilelik sürecini takip etmesi için geliştirilmiş bir mobil uygulamadır. Bu politika, hangi verilerin nerede saklandığını, hangilerinin cihazınızdan çıktığını ve kimlerle paylaşıldığını açıklar.</p>
+            <p>Kısaca: Uygulamaya girdiğiniz kayıtlar cihazınızda saklanır. Hesap açarsanız e-posta adresiniz sunucularımızda tutulur. Pro aboneyseniz ve bir AI raporu isterseniz, raporun hazırlanması için son günlere ait sağlık kayıtlarınız sunucumuza ve yapay zeka sağlayıcımıza gönderilir. Ücretsiz sürümde reklamlar Google AdMob tarafından gösterilir.</p>
         </div>
 
         <div class="card">
-            <h2>2. Ücretsiz ve Pro Sürüm: Veri Toplama Farkı</h2>
-            <p>Uygulamanın ücretsiz ve Pro sürümleri arasında veri toplama açısından önemli bir fark bulunmaktadır:</p>
-
+            <h2>2. Özet Tablo</h2>
             <table class="comparison-table">
                 <thead>
-                    <tr>
-                        <th>Konu</th>
-                        <th><span class="badge-free">ÜCRETSİZ</span></th>
-                        <th><span class="badge-pro">PRO</span></th>
-                    </tr>
+                    <tr><th>Veri</th><th>Nerede</th><th>Ne zaman cihazdan çıkar?</th></tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td><strong>Veri toplama</strong></td>
-                        <td>Herhangi bir veri toplanmaz</td>
-                        <td>Anonimleştirilmiş veriler toplanır</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Uzak sunucuya veri gönderimi</strong></td>
-                        <td>Gönderilmez</td>
-                        <td>Anonimleştirilmiş olarak gönderilir</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Kişisel veri paylaşımı</strong></td>
-                        <td>Paylaşılmaz</td>
-                        <td>Paylaşılmaz</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Reklamlar (AdMob)</strong></td>
-                        <td>Gösterilir</td>
-                        <td>Gösterilmez</td>
-                    </tr>
-                    <tr>
-                        <td><strong>AI özellikleri</strong></td>
-                        <td>Yok</td>
-                        <td>Anonimleştirilmiş veri ile çalışır</td>
-                    </tr>
+                    <tr><td><strong>Gebelik ve sağlık kayıtları, notlar, takvim, listeler</strong></td><td>Cihazınız</td><td>Yalnızca Pro kullanıcı AI raporu istediğinde (bkz. Bölüm 5)</td></tr>
+                    <tr><td><strong>Profil fotoğrafı</strong></td><td>Cihazınız</td><td>Hiçbir zaman</td></tr>
+                    <tr><td><strong>E-posta ve hesap bilgileri</strong></td><td>Supabase sunucuları</td><td>Hesap oluşturduğunuzda</td></tr>
+                    <tr><td><strong>Abonelik durumu</strong></td><td>Apple, RevenueCat, Supabase</td><td>Satın alma ve doğrulama sırasında</td></tr>
+                    <tr><td><strong>Reklam tanımlayıcısı ve reklam verileri</strong></td><td>Google AdMob</td><td>Ücretsiz sürümde reklam gösterilirken</td></tr>
                 </tbody>
             </table>
-
-            <div class="highlight-box highlight-free">
-                <p>Ücretsiz sürümde herhangi bir veri toplanmaz ve uzak sunuculara gönderilmez. Tüm verileriniz yalnızca cihazınızda saklanır.</p>
-            </div>
-            <div class="highlight-box highlight-pro">
-                <p>Pro sürümde yapay zeka özellikleri için veriler anonimleştirilerek sunuculara gönderilir. Bu veriler kişisel olarak tanımlanabilir değildir.</p>
-            </div>
         </div>
 
         <div class="card">
-            <h2>3. Ücretsiz Sürüm — Veri Saklama</h2>
-            <p>Ücretsiz sürümde girdiğiniz tüm veriler <strong>yalnızca cihazınızın yerel depolama alanında</strong> saklanır:</p>
+            <h2>3. Cihazınızda Saklanan Veriler</h2>
+            <p>Aşağıdaki veriler <strong>cihazınızın yerel depolama alanında</strong> saklanır ve sunucularımıza yedeklenmez ya da senkronize edilmez:</p>
             <ul>
-                <li>Gebelik bilgileri (son adet tarihi, bebek adı, cinsiyet)</li>
-                <li>Günlük sağlık kayıtları (kilo, ruh hali, semptomlar, su tüketimi, uyku süresi)</li>
-                <li>Takvim etkinlikleri (doktor randevuları, ultrason tarihleri)</li>
-                <li>Hatırlatıcılar (su içme, vitamin alma vb.)</li>
-                <li>Notlar ve doktor soruları</li>
-                <li>Alışveriş listeleri</li>
+                <li>Gebelik bilgileri (son adet tarihi, bebek adı ve cinsiyeti, başlangıç kilosu)</li>
+                <li>Günlük sağlık kayıtları (kilo, ruh hali, semptomlar, su tüketimi, uyku süresi, günlük not)</li>
+                <li>Bebek tekme sayımları</li>
+                <li>Takvim etkinlikleri, hatırlatıcılar, notlar, doktor soruları ve alışveriş listeleri</li>
+                <li>Profil fotoğrafı (kamera veya galeriden seçtiğinizde)</li>
                 <li>Uygulama tercihleri (dil, tema)</li>
             </ul>
-            <p><strong>Bu veriler toplanmaz, uzak sunuculara gönderilmez ve üçüncü taraflarla paylaşılmaz.</strong></p>
+            <p>Bu veriler, Bölüm 5'te anlatılan AI raporu durumu dışında cihazınızdan çıkmaz.</p>
         </div>
 
         <div class="card">
-            <h2>4. Pro Sürüm — Anonimleştirilmiş Veri Toplama</h2>
-            <p>Pro sürümde, yapay zeka özellikleri (AI Haftalık Rapor ve AI Doktor Asistanı) için aşağıdaki veriler anonimleştirilerek sunuculara gönderilir:</p>
+            <h2>4. Hesap (İsteğe Bağlı)</h2>
+            <p>Uygulamanın temel özellikleri hesap açmadan kullanılabilir. AI raporlarını kullanmak veya Pro üyeliğinizi hesabınıza bağlamak için e-posta ve şifreyle hesap oluşturabilirsiniz. Hesap oluşturduğunuzda şu bilgiler Supabase altyapısındaki sunucularımızda saklanır:</p>
             <ul>
-                <li>Genel kullanım istatistikleri (özellik kullanım sıklığı gibi)</li>
-                <li>AI analizi için gereken sağlık özet verileri (kimliğinizle ilişkilendirilmez)</li>
+                <li>E-posta adresiniz ve şifrenizin şifrelenmiş (hash) hali</li>
+                <li>Hesabınıza atanan rastgele bir kullanıcı kimliği</li>
+                <li>Pro üyelik durumunuz, abonelik planı ve bitiş tarihi</li>
+                <li>Pro kullanıcıların oluşturduğu Bebek Takip hediye kodları (kod, son kullanma tarihi ve kullanım durumu)</li>
             </ul>
-            <p><strong>Kişisel tanımlayıcı bilgiler (isim, e-posta, cihaz tanımlayıcısı vb.) hiçbir zaman sunuculara gönderilmez.</strong> Tüm iletim şifreli (HTTPS) bağlantı üzerinden gerçekleşir. AI analiz sonuçları cihazınıza döner ve yerel olarak saklanır.</p>
+            <p>E-posta adresiniz yalnızca giriş yapmanız, e-posta doğrulaması ve şifre sıfırlama için kullanılır. Pazarlama e-postası göndermeyiz.</p>
         </div>
 
         <div class="card">
-            <h2>5. Üçüncü Taraf Hizmetler</h2>
-            <p>Uygulama aşağıdaki üçüncü taraf hizmetleri kullanmaktadır:</p>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Hizmet</th>
-                        <th>Amaç</th>
-                        <th>Kapsam</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>RevenueCat</strong></td>
-                        <td>Pro abonelik yönetimi ve satın alma doğrulama</td>
-                        <td>Tüm kullanıcılar</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Google AdMob</strong></td>
-                        <td>Uygulama içi reklamlar</td>
-                        <td>Yalnızca ücretsiz kullanıcılar</td>
-                    </tr>
-                </tbody>
-            </table>
-            <p>Bu hizmetler kendi gizlilik politikalarına tabidir. RevenueCat için <a href="https://www.revenuecat.com/privacy" style="color:#2E7D32;" target="_blank">revenuecat.com/privacy</a>, Google için <a href="https://policies.google.com/privacy" style="color:#2E7D32;" target="_blank">policies.google.com/privacy</a> adreslerini inceleyebilirsiniz.</p>
+            <h2>5. Pro AI Raporları</h2>
+            <p>Pro aboneler günlük ve aylık AI raporu isteyebilir. Bir rapor istediğinizde:</p>
+            <ul>
+                <li>Uygulama, gebelik haftanızı ve rapor dönemine ait (günlük rapor için son 2 gün, aylık rapor için son 30 gün) sağlık kayıtlarınızı ve tekme sayımlarınızı şifreli (HTTPS) bağlantıyla sunucumuza gönderir. Bu kayıtlar kilo, ruh hali, semptomlar, su, uyku, günlük notlar ve tekme sayılarını içerir.</li>
+                <li>Sunucumuz, bu verileri raporu hazırlamak için yapay zeka sağlayıcımız <strong>Anthropic</strong>'e (Claude modeli) iletir. İstekle birlikte adınız veya e-posta adresiniz gönderilmez.</li>
+                <li>Gönderilen ham sağlık kayıtlarınız sunucumuzda saklanmaz. Oluşturulan rapor metni, hesabınızla ilişkilendirilmiş olarak sunucumuzda saklanabilir.</li>
+            </ul>
+            <p>Bu veriler sağlıkla ilgili olduğundan özel nitelikli kişisel veri sayılır. AI raporu istemek tamamen isteğe bağlıdır; raporu istediğinizde bu verilerin yukarıda anlatılan amaçla işlenmesine açık rıza vermiş olursunuz. Rapor istemediğiniz sürece sağlık kayıtlarınız cihazınızdan çıkmaz.</p>
+            <div class="highlight-box highlight-pro">
+                <p>AI raporları genel bilgilendirme amaçlıdır; tıbbi teşhis veya tedavi önerisi değildir. Sağlığınızla ilgili kararlar için doktorunuza danışın.</p>
+            </div>
         </div>
 
         <div class="card">
-            <h2>6. Reklamlar (Ücretsiz Kullanıcılar)</h2>
-            <p>Ücretsiz sürümde Google AdMob tarafından sunulan reklamlar gösterilir. AdMob, reklam kişiselleştirme amacıyla cihaz tanımlayıcıları ve kullanım verileri toplayabilir. Bu, AdMob'un kendi gizlilik politikasına tabidir. Pro üyeliğe geçerek reklamsız deneyim yaşayabilirsiniz.</p>
+            <h2>6. Reklamlar ve İzleme (Ücretsiz Kullanıcılar)</h2>
+            <p>Ücretsiz sürümde Google AdMob tarafından banner ve geçiş reklamları gösterilir. AdMob; reklam göstermek, ölçmek ve dolandırıcılığı önlemek için cihaz bilgileri, IP adresi, reklam etkileşimleri ve izin verirseniz reklam tanımlayıcısı (IDFA) gibi verileri toplayabilir.</p>
+            <p>iOS'ta reklam tanımlayıcınıza erişmeden önce App Tracking Transparency izni istenir. İzin vermezseniz reklamlar kişiselleştirilmeden gösterilir. Bu tercihi istediğiniz zaman Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme bölümünden değiştirebilirsiniz.</p>
+            <p>Pro aboneler reklam görmez.</p>
         </div>
 
         <div class="card">
             <h2>7. Abonelik ve Satın Almalar</h2>
-            <p>Pro üyelik, RevenueCat altyapısı üzerinden App Store aracılığıyla yönetilir. Abonelik satın alındığında RevenueCat, işlemi doğrulamak için gerekli verileri işler. Ödeme bilgileriniz Apple tarafından güvenli şekilde işlenir; uygulamamız ödeme bilgilerinize erişmez. Abonelik yönetimi (iptal, yenileme) App Store üzerinden yapılır.</p>
+            <p>Gebem Pro abonelikleri App Store üzerinden satın alınır; ödeme bilgilerinizi Apple işler ve bu bilgilere erişimimiz yoktur. Satın almaları doğrulamak ve Pro erişimini yönetmek için <strong>RevenueCat</strong> kullanılır. RevenueCat; satın alma geçmişini, anonim bir uygulama kullanıcı kimliğini ve giriş yaptıysanız hesabınızın kullanıcı kimliğini işler.</p>
         </div>
 
         <div class="card">
-            <h2>8. Cihaz İzinleri</h2>
-            <p>Uygulama aşağıdaki cihaz izinlerini talep edebilir:</p>
+            <h2>8. Üçüncü Taraf Hizmetler</h2>
             <table>
-                <thead>
-                    <tr>
-                        <th>İzin</th>
-                        <th>Amaç</th>
-                    </tr>
-                </thead>
+                <thead><tr><th>Hizmet</th><th>Amaç</th><th>Gizlilik politikası</th></tr></thead>
                 <tbody>
-                    <tr>
-                        <td>Bildirimler</td>
-                        <td>Hatırlatıcılar (su içme, vitamin alma, doktor randevusu vb.) için</td>
-                    </tr>
-                    <tr>
-                        <td>İnternet Erişimi</td>
-                        <td>RevenueCat abonelik doğrulama, AdMob reklamlar ve Pro AI özellikleri için</td>
-                    </tr>
+                    <tr><td><strong>Supabase</strong></td><td>Hesap, abonelik durumu ve AI rapor sunucusu</td><td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></td></tr>
+                    <tr><td><strong>Anthropic</strong></td><td>AI rapor metninin üretilmesi</td><td><a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">anthropic.com/legal/privacy</a></td></tr>
+                    <tr><td><strong>RevenueCat</strong></td><td>Abonelik doğrulama</td><td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></td></tr>
+                    <tr><td><strong>Google AdMob</strong></td><td>Reklamlar (yalnızca ücretsiz sürüm)</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+                    <tr><td><strong>Apple</strong></td><td>Ödeme ve abonelik</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></td></tr>
                 </tbody>
             </table>
-            <p>Bu izinler yalnızca belirtilen amaçlarla kullanılır.</p>
+            <p>Bu hizmet sağlayıcıların sunucuları Türkiye dışında bulunabilir; bu nedenle verileriniz yurt dışına aktarılabilir. Verilerinizi satmayız ve yukarıdakiler dışında üçüncü taraflarla paylaşmayız.</p>
         </div>
 
         <div class="card">
-            <h2>9. Bildirimler</h2>
-            <p>Uygulama, su içme, vitamin ve randevu hatırlatmaları için yerel bildirimler gönderir. Bu bildirimler tamamen cihazınızda oluşturulur ve herhangi bir sunucuyla iletişim kurmaz.</p>
+            <h2>9. Cihaz İzinleri</h2>
+            <table>
+                <thead><tr><th>İzin</th><th>Amaç</th></tr></thead>
+                <tbody>
+                    <tr><td>Bildirimler</td><td>Hatırlatıcılar (su, vitamin, randevu vb.). Bildirimler cihazınızda oluşturulur.</td></tr>
+                    <tr><td>Kamera ve Fotoğraflar</td><td>Profil fotoğrafı seçmek veya çekmek. Fotoğraf cihazınızda kalır.</td></tr>
+                    <tr><td>İzleme (ATT)</td><td>Ücretsiz sürümde kişiselleştirilmiş reklamlar</td></tr>
+                </tbody>
+            </table>
+            <p>Tüm izinler isteğe bağlıdır; reddetmeniz durumunda ilgili özellik dışında uygulama çalışmaya devam eder.</p>
         </div>
 
         <div class="card">
-            <h2>10. Veri Silme</h2>
-            <p>Uygulamayı cihazınızdan kaldırdığınızda tüm yerel veriler kalıcı olarak silinir. Uygulama içinden de kayıtlarınızı istediğiniz zaman silebilirsiniz. RevenueCat'teki abonelik kayıtları için <a href="mailto:support@revenuecat.com" style="color:#2E7D32;">support@revenuecat.com</a> adresine başvurabilirsiniz.</p>
+            <h2>10. Saklama Süresi ve Veri Silme</h2>
+            <ul>
+                <li><strong>Cihazdaki veriler:</strong> Kayıtlarınızı uygulama içinden istediğiniz zaman silebilirsiniz. Uygulamayı kaldırdığınızda tüm yerel veriler silinir.</li>
+                <li><strong>Hesap verileri:</strong> Hesabınız açık kaldığı sürece saklanır. Hesabınızın ve ona bağlı tüm verilerin (e-posta, abonelik durumu, AI raporları, hediye kodları) silinmesini istemek için hesabınıza kayıtlı e-posta adresinden <a href="mailto:osmanoguzhansavas@gmail.com">osmanoguzhansavas@gmail.com</a> adresine yazabilirsiniz. Talebiniz en geç 30 gün içinde yerine getirilir.</li>
+                <li><strong>Abonelik:</strong> Hesabınızı silmek App Store aboneliğinizi iptal etmez. Aboneliği App Store &gt; Apple ID &gt; Abonelikler bölümünden iptal etmeniz gerekir.</li>
+            </ul>
         </div>
 
         <div class="card">
-            <h2>11. Değişiklikler</h2>
-            <p>Bu gizlilik politikası zaman zaman güncellenebilir. Önemli değişiklikler uygulama içinden ve uygulama güncellemesiyle birlikte duyurulacaktır.</p>
+            <h2>11. Haklarınız (KVKK)</h2>
+            <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, yurt dışına aktarıldığı üçüncü kişileri bilme ve işlemeye itiraz etme haklarına sahipsiniz. Avrupa Birliği'nde yaşıyorsanız GDPR kapsamındaki benzer haklarınız da geçerlidir. Taleplerinizi <a href="mailto:osmanoguzhansavas@gmail.com">osmanoguzhansavas@gmail.com</a> adresine iletebilirsiniz.</p>
         </div>
 
         <div class="card">
-            <h2>12. İletişim</h2>
-            <p>Gizlilik politikamız hakkında sorularınız için bizimle iletişime geçebilirsiniz:</p>
-            <p><strong>E-posta:</strong> <a href="mailto:osmanoguzhansavas@gmail.com" style="color:#2E7D32;">osmanoguzhansavas@gmail.com</a></p>
+            <h2>12. Çocukların Gizliliği</h2>
+            <p>Uygulama yetişkin kullanıcılar için tasarlanmıştır. 13 yaşından küçük çocuklardan bilerek veri toplamayız.</p>
+        </div>
+
+        <div class="card">
+            <h2>13. Değişiklikler</h2>
+            <p>Bu politika güncellenebilir. Güncel sürüm her zaman bu sayfada yayımlanır ve sayfanın üstündeki tarih değiştirilir. Önemli değişiklikler uygulama güncellemesiyle birlikte duyurulur.</p>
+        </div>
+
+        <div class="card">
+            <h2>14. İletişim</h2>
+            <p>Gizlilikle ilgili sorularınız ve talepleriniz için: <strong>E-posta:</strong> <a href="mailto:osmanoguzhansavas@gmail.com">osmanoguzhansavas@gmail.com</a></p>
         </div>
 
         <div class="back-link">
-            <a href="index.html">Ana Sayfaya Dön</a>
+            <a href="index.html">Destek Sayfasına Dön</a>
         </div>
 
         <div class="footer">
