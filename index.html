@@ -135,6 +135,7 @@
             font-size: 16px;
             color: #555;
         }
+        .contact-info a { overflow-wrap: anywhere; }
         .contact-info a {
             color: #2E7D32;
             text-decoration: none;
@@ -179,72 +180,79 @@
 
         <div class="card">
             <h2>Uygulama Hakkında</h2>
-            <p>Gebem, anne adayları için geliştirilmiş kapsamlı bir gebelik takip uygulamasıdır. Hamilelik sürecinizi hafta hafta takip edin, günlük sağlık kayıtlarınızı tutun ve doğuma hazırlanın. Temel özellikler çevrimiçi bağlantı gerektirmeden çalışır ve gizliliğinize saygı gösterir. Pro üyelikle yapay zeka destekli özelliklerden yararlanın.</p>
+            <p>Gebem, anne adayları için geliştirilmiş bir gebelik takip uygulamasıdır. Hamilelik sürecinizi hafta hafta takip edin, günlük sağlık kayıtlarınızı tutun ve doğuma hazırlanın. Kayıtlarınız cihazınızda saklanır ve temel özellikler hesap açmadan kullanılabilir. Gebem Pro ile yapay zeka destekli kişisel raporlar alabilir, reklamsız kullanabilirsiniz.</p>
         </div>
 
         <div class="card">
             <h2>Ücretsiz Özellikler</h2>
             <ul class="features">
                 <li>Haftalık gebelik takibi ve bebek gelişimi</li>
-                <li>Günlük sağlık takibi (kilo, ruh hali, semptomlar)</li>
+                <li>Günlük sağlık takibi (kilo, ruh hali, semptomlar, su, uyku)</li>
+                <li>Bebek tekme sayacı</li>
                 <li>Takvim ve etkinlik planlama (doktor, ultrason)</li>
                 <li>Alışveriş listeleri (yenidoğan ihtiyaçları, hastane çantası)</li>
                 <li>Hatırlatıcılar (su, vitamin, randevu)</li>
-                <li>Notlar ve doktor soruları</li>
-                <li>Karanlık mod ve çoklu dil desteği (TR/EN)</li>
+                <li>Notlar ve doktora sorulacaklar</li>
+                <li>Rehber: beslenme, kitap önerileri, videolar ve makaleler</li>
+                <li>Karanlık mod ve Türkçe/İngilizce dil desteği</li>
             </ul>
         </div>
 
         <div class="card">
             <h2>Pro Özellikler <span class="pro-badge">PRO</span></h2>
             <ul class="features">
-                <li>AI Haftalık Rapor — Sağlık verilerinizi analiz eden kişiselleştirilmiş yapay zeka raporları</li>
-                <li>AI Doktor Asistanı — Sorularınızı yapay zekaya sorun, anında yanıt alın</li>
-                <li>Kitap Bölümü — Hamilelik ve ebeveynlik kitaplarına tam erişim</li>
-                <li>Reklamsız Deneyim — Hiçbir reklam görmeden kesintisiz kullanım</li>
+                <li>AI Günlük Rapor: Son iki günün sağlık kayıtları ve tekme sayımlarına göre kısa, kişisel özet ve öneriler</li>
+                <li>AI Aylık Rapor: Son 30 günün kayıtlarına göre eğilimler ve öneriler</li>
+                <li>Reklamsız Deneyim: Hiç reklam görmeden kesintisiz kullanım</li>
+                <li>Bebek Takip Hediye Kodu: Kardeş uygulama Bebek Takip'te 1 ay ücretsiz Pro</li>
             </ul>
+            <p style="margin-top:12px; font-size:14px; color:#888;">AI raporları genel bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.</p>
         </div>
 
         <div class="card">
-            <h2>Pro Üyelik Fiyatları</h2>
-            <div class="pricing-grid">
+            <h2>Gebem Pro Planları</h2>
+            <div class="pricing-grid" style="grid-template-columns: repeat(2, 1fr);">
                 <div class="pricing-card">
                     <div class="label">Aylık</div>
-                    <div class="price">&#8378;69,99</div>
-                    <div class="period">/ ay</div>
+                    <div class="period">her ay otomatik yenilenir</div>
                 </div>
                 <div class="pricing-card best">
                     <div class="label">Yıllık</div>
-                    <div class="price">&#8378;449,99</div>
-                    <div class="period">/ yıl</div>
-                    <span class="save">%46 Tasarruf</span>
-                </div>
-                <div class="pricing-card">
-                    <div class="label">Ömür Boyu</div>
-                    <div class="price">&#8378;899</div>
-                    <div class="period">tek seferlik</div>
+                    <div class="period">her yıl otomatik yenilenir</div>
                 </div>
             </div>
-            <p style="margin-top:16px; font-size:14px; color:#888;">Abonelikler App Store üzerinden yönetilir. İstediğiniz zaman iptal edebilirsiniz.</p>
+            <p style="margin-top:16px; font-size:14px; color:#888;">Güncel fiyatlar, satın almadan önce uygulamada ülkenizin para birimiyle gösterilir. Ödeme Apple ID hesabınızdan alınır. Abonelik, dönem bitmeden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir. Ayrıntılar için <a href="terms.html" style="color:#2E7D32;">Kullanım Koşulları</a>'na bakın.</p>
         </div>
 
         <div class="card">
             <h2>Sıkça Sorulan Sorular</h2>
             <div class="faq-item">
-                <strong>Verilerim güvenli mi?</strong>
-                <span>Ücretsiz sürümde herhangi bir veri toplanmaz ve uzak sunucuya gönderilmez; tüm verileriniz yalnızca cihazınızda saklanır. Pro sürümde ise AI özellikleri için veriler anonimleştirilerek sunuculara gönderilir; kişisel olarak tanımlanabilir hiçbir bilgi iletilmez.</span>
+                <strong>Verilerim nerede saklanıyor?</strong>
+                <span>Sağlık kayıtlarınız, notlarınız, takviminiz ve listeleriniz cihazınızda saklanır. Hesap açarsanız yalnızca e-posta adresiniz ve abonelik durumunuz sunucumuzda tutulur. Pro kullanıcı olarak bir AI raporu istediğinizde, raporun hazırlanması için ilgili dönemin sağlık kayıtları sunucumuza ve yapay zeka sağlayıcımıza gönderilir. Ayrıntılar <a href="privacy.html" style="color:#2E7D32;">Gizlilik Politikası</a>'nda.</span>
+            </div>
+            <div class="faq-item">
+                <strong>Hesap açmak zorunda mıyım?</strong>
+                <span>Hayır. Temel özellikler hesapsız çalışır. AI raporlarını kullanmak için e-posta ile hesap oluşturmanız gerekir.</span>
+            </div>
+            <div class="faq-item">
+                <strong>Telefonumu değiştirirsem verilerim taşınır mı?</strong>
+                <span>Şu an kayıtlar buluta yedeklenmez. Uygulamayı silerseniz veya cihaz değiştirirseniz cihazdaki kayıtlar taşınmaz.</span>
             </div>
             <div class="faq-item">
                 <strong>Pro aboneliği nasıl iptal ederim?</strong>
-                <span>App Store &gt; Apple ID &gt; Abonelikler bölümünden istediğiniz zaman iptal edebilirsiniz. İptal sonrası mevcut dönem sonuna kadar Pro erişiminiz devam eder.</span>
+                <span>iPhone'unuzda Ayarlar &gt; Apple ID &gt; Abonelikler bölümünden istediğiniz zaman iptal edebilirsiniz. İptal sonrası mevcut dönem sonuna kadar Pro erişiminiz devam eder.</span>
             </div>
             <div class="faq-item">
-                <strong>Ömür boyu plan nedir?</strong>
-                <span>Tek seferlik ödemeyle Pro özelliklere kalıcı olarak erişebilirsiniz. Aylık ya da yıllık ücret ödemezsiniz.</span>
+                <strong>Satın aldığım Pro görünmüyor, ne yapmalıyım?</strong>
+                <span>Pro ekranındaki "Satın Alımları Geri Yükle" düğmesine dokunun. Pro üyeliğiniz hesabınıza bağlıysa "Hesabınla Giriş Yap" ile giriş yapın. Sorun devam ederse bize e-posta gönderin.</span>
             </div>
             <div class="faq-item">
-                <strong>Abonelik yenileme nasıl çalışır?</strong>
-                <span>Aylık ve yıllık planlar dönem sonunda otomatik olarak yenilenir. App Store üzerinden yönetebilirsiniz.</span>
+                <strong>İade alabilir miyim?</strong>
+                <span>Ödemeleri Apple işler. İade talebinizi <a href="https://reportaproblem.apple.com" style="color:#2E7D32;" target="_blank" rel="noopener">reportaproblem.apple.com</a> üzerinden iletebilirsiniz.</span>
+            </div>
+            <div class="faq-item">
+                <strong>Hesabımı nasıl silerim?</strong>
+                <span>Hesabınıza kayıtlı e-posta adresinden osmanoguzhansavas@gmail.com adresine "Hesap silme" konulu bir e-posta gönderin. Hesabınız ve ona bağlı tüm veriler 30 gün içinde silinir. Hesap silmek App Store aboneliğinizi iptal etmez.</span>
             </div>
             <div class="faq-item">
                 <strong>Ücretsiz sürümde reklam var mı?</strong>
@@ -256,6 +264,7 @@
             <h2>Destek &amp; İletişim</h2>
             <div class="contact-info">
                 <p>Soru, öneri veya geri bildirimleriniz için bizimle iletişime geçebilirsiniz:</p>
+                <p style="font-size:14px; color:#888;">Genellikle 2 iş günü içinde yanıt veriyoruz.</p>
                 <br>
                 <p><strong>E-posta:</strong> <a href="mailto:osmanoguzhansavas@gmail.com">osmanoguzhansavas@gmail.com</a></p>
             </div>
@@ -263,6 +272,7 @@
 
         <div class="links">
             <a href="privacy.html">Gizlilik Politikası</a>
+            <a href="terms.html">Kullanım Koşulları</a>
         </div>
 
         <div class="footer">
