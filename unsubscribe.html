@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abonelikten Çık — Gebem: Hamilelik &amp; Gebelik</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #F1F8E9;
+            color: #333;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .header h1 {
+            font-size: 28px;
+            color: #2E7D32;
+            margin-bottom: 4px;
+        }
+        .header p {
+            font-size: 14px;
+            color: #999;
+        }
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .card h2 {
+            font-size: 18px;
+            color: #2E7D32;
+            margin-bottom: 12px;
+        }
+        .card p {
+            margin-bottom: 10px;
+            color: #555;
+        }
+        .card ul {
+            margin: 8px 0 8px 20px;
+            color: #555;
+        }
+        .card ul li {
+            padding: 3px 0;
+        }
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+        .comparison-table th, .comparison-table td {
+            text-align: left;
+            padding: 12px 14px;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+        }
+        .comparison-table th {
+            color: #2E7D32;
+            font-size: 13px;
+            background: #E8F5E9;
+        }
+        .comparison-table th:first-child { border-radius: 8px 0 0 0; }
+        .comparison-table th:last-child { border-radius: 0 8px 0 0; }
+        .badge-free {
+            display: inline-block;
+            background: #E8F5E9;
+            color: #2E7D32;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+        .badge-pro {
+            display: inline-block;
+            background: linear-gradient(135deg, #F9A825, #F57F17);
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+        .highlight-box {
+            border-left: 4px solid;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 16px;
+            margin: 12px 0;
+        }
+        .highlight-box p {
+            margin: 0;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .highlight-free {
+            background: #E8F5E9;
+            border-color: #4CAF50;
+        }
+        .highlight-free p {
+            color: #2E7D32;
+        }
+        .highlight-pro {
+            background: #FFF8E1;
+            border-color: #F9A825;
+        }
+        .highlight-pro p {
+            color: #E65100;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+        }
+        table th, table td {
+            text-align: left;
+            padding: 10px 12px;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+            color: #555;
+        }
+        table th {
+            color: #2E7D32;
+            font-size: 13px;
+        }
+        .back-link {
+            text-align: center;
+            margin-top: 32px;
+        }
+        .back-link a {
+            display: inline-block;
+            background: #2E7D32;
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 15px;
+        }
+        .back-link a:hover {
+            background: #1B5E20;
+        }
+        .card a { color: #2E7D32; overflow-wrap: anywhere; }
+        .footer {
+            text-align: center;
+            margin-top: 48px;
+            color: #999;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>E-posta Aboneliğinden Çık</h1>
+            <p>Gebem: Hamilelik &amp; Gebelik kampanya ve duyuru e-postaları</p>
+        </div>
+
+        <div class="card" id="box">
+            <p id="msg">Kampanya, yenilik ve indirim e-postalarını artık almak istemiyorsanız aşağıdaki düğmeye dokunun. Hesap, güvenlik ve şifre sıfırlama e-postaları bu işlemden etkilenmez.</p>
+            <p style="text-align:center; margin-top:16px;">
+                <button id="btn" type="button" style="background:#2E7D32;color:#fff;border:0;padding:12px 28px;border-radius:12px;font-size:15px;cursor:pointer;">Abonelikten çık</button>
+            </p>
+            <p style="font-size:13px;color:#888;margin-top:16px;">İzninizi dilediğiniz zaman uygulamada Ayarlar &gt; Hesap ve Gizlilik &gt; Kampanya e-postaları bölümünden de kapatabilir veya yeniden açabilirsiniz.</p>
+        </div>
+
+        <script>
+        (function () {
+            var FN = 'https://relgnumudlrhhdtswwem.supabase.co/functions/v1/email-unsubscribe';
+            var token = new URLSearchParams(location.search).get('t') || '';
+            var msg = document.getElementById('msg');
+            var btn = document.getElementById('btn');
+            var valid = /^[0-9a-f-]{36}$/i.test(token);
+            if (!valid) {
+                msg.textContent = 'Bu bağlantı geçersiz veya eksik. E-postadaki "abonelikten çık" bağlantısını yeniden açın ya da bize e-posta gönderin: osmanoguzhansavas@gmail.com';
+                btn.style.display = 'none';
+                return;
+            }
+            btn.addEventListener('click', function () {
+                btn.disabled = true;
+                btn.textContent = 'İşleniyor…';
+                fetch(FN + '?t=' + encodeURIComponent(token), { method: 'POST' })
+                    .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+                    .then(function (res) {
+                        if (res.ok && res.body && res.body.ok) {
+                            msg.textContent = 'Aboneliğiniz iptal edildi. Artık kampanya e-postası almayacaksınız.';
+                            btn.style.display = 'none';
+                        } else {
+                            throw new Error('fail');
+                        }
+                    })
+                    .catch(function () {
+                        msg.textContent = 'İşlem şu an tamamlanamadı. Lütfen biraz sonra tekrar deneyin ya da osmanoguzhansavas@gmail.com adresine "abonelikten çık" yazın.';
+                        btn.disabled = false;
+                        btn.textContent = 'Tekrar dene';
+                    });
+            });
+        })();
+        </script>
+
+
+        <div class="card" id="iletisim">
+            <h2>İletişim</h2>
+            <p><strong>Uygulama:</strong> Gebem: Hamilelik &amp; Gebelik</p>
+            <p><strong>E-posta:</strong> <a href="mailto:osmanoguzhansavas@gmail.com">osmanoguzhansavas@gmail.com</a></p>
+            <p><strong>Destek sayfası:</strong> <a href="index.html">Destek ve sık sorulan sorular</a></p>
+            <p>Soru, şikâyet, abonelik ve KVKK kapsamındaki tüm başvurularınızı bu adrese iletebilirsiniz. Genellikle 2 iş günü içinde, en geç 30 gün içinde yanıt veriyoruz.</p>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">Destek Sayfasına Dön</a>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Gebem: Hamilelik &amp; Gebelik. Tüm hakları saklıdır.</p>
+        </div>
+    </div>
+</body>
+</html>
